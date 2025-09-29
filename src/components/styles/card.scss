@@ -1,0 +1,147 @@
+$color-brand-light: #4ed1d1;
+
+.cardV3 {
+  // margin-top: 40rpx;
+  background-color: #ffff;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.1);
+
+  &.default {
+
+    &.active {
+      border: 2rpx solid $color-brand-light;
+      box-shadow: 0 0 10rpx rgba(19, 194, 194, 0.5);
+      // box-shadow: 0 0 15rpx rgba(19, 194, 194, 0.5);
+      animation: glow 1.5s infinite alternate;
+
+      @keyframes glow {
+        0% {
+          box-shadow: 0 0 10rpx rgba(19, 194, 194, 0.5);
+          // box-shadow: 0 0 15rpx rgba(19, 194, 194, 0.5);
+        }
+
+        100% {
+          box-shadow: 0 0 20rpx rgba(19, 194, 194, 0.7);
+          // box-shadow: 0 0 30rpx rgba(19, 194, 194, 0.7);
+        }
+      }
+    }
+  }
+
+  &.live {
+    // border: none;
+    // border: 2rpx solid #fd6f59;
+    // background: linear-gradient(to bottom left, #fd6f59, #ffe2d2, #ffebc3);
+    background: linear-gradient(to top left, #ffebc3, #ffe2d2, #fd6f59);
+
+    // border-radius: 16rpx;
+    // border: none;
+    // box-shadow: 0 0 10rpx rgba(253, 111, 89, 0.5);
+
+    &.active {
+      border: none;
+      box-shadow: 0 0 10rpx rgba(253, 111, 89, 0.5);
+      // box-shadow: 0 0 10rpx rgba(253, 111, 89, 0.7);
+    }
+
+    .cardContent {
+      // min-height: 240rpx;
+
+      .title {
+
+        .titleText {
+          color: #fff;
+        }
+
+        .subTitleText {
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  &.member {
+    // border: 2rpx solid #fd6f59;
+    // background: linear-gradient(to top left, #ffebc3, #ffe2d2, #fd6f59);
+    // background: linear-gradient(to bottom right, #a97d4c, #ffe2d2, #623c17);
+    // background: linear-gradient(to bottom right, #a97d4c, #ffe2b6);
+    background: linear-gradient(to bottom right, #623c17 , #ffebc3);
+
+    &.active {
+      border: none;
+      box-shadow: 0 0 10rpx rgba(253, 111, 89, 0.5);
+    }
+
+    .cardContent {
+
+      .title {
+
+        .titleText {
+          color: #fff;
+        }
+
+        .subTitleText {
+          color: #fff;
+        }
+      }
+    }
+  }
+  &.whiteblue {
+    background: #e4e9f5;
+    &.active {
+      border: 2rpx solid $color-brand-light;
+      box-shadow: 0 0 10rpx rgba(19, 194, 194, 0.5);
+      // box-shadow: 0 0 15rpx rgba(19, 194, 194, 0.5);
+      animation: glow 1.5s infinite alternate;
+
+      @keyframes glow {
+        0% {
+          box-shadow: 0 0 10rpx rgba(19, 194, 194, 0.5);
+          // box-shadow: 0 0 15rpx rgba(19, 194, 194, 0.5);
+        }
+
+        100% {
+          box-shadow: 0 0 20rpx rgba(19, 194, 194, 0.7);
+          // box-shadow: 0 0 30rpx rgba(19, 194, 194, 0.7);
+        }
+      }
+    }
+  }
+
+  .cardContent {
+    // margin-top: 40rpx;
+    padding-top: 20rpx;
+    padding-left: 30rpx;
+    padding-right: 30rpx;
+    padding-bottom: 30rpx;
+    // display: flex;
+    // align-items: flex-end;
+
+    .title {
+      margin-bottom: 20rpx;
+      width: 100%;
+      display: flex;
+      align-items: flex-end;
+
+      .titleText {
+        margin-right: 10rpx;
+        font-size: 32rpx;
+        // font-weight: bold;
+      }
+
+      .subTitleText {
+        font-size: 22rpx;
+        color: #999999;
+      }
+
+      .more {
+        margin-left: auto;
+
+        .moreIcon {
+          margin-top: 2rpx;
+          // font-size: 24rpx;
+        }
+      }
+    }
+  }
+}

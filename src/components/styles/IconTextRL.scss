@@ -1,0 +1,28 @@
+.iconText {
+  .item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // width: 50%;
+    color: #111;
+
+    .itemText {
+      font-size: 24rpx;
+    }
+
+    :global {
+      .at-icon {
+        // color: #999;
+        font-size: 24rpx;
+        margin-top: -2rpx;
+        // margin-right: 8rpx;
+      }
+    }
+
+    // Image {
+    //   width: 35rpx;
+    //   height: 35rpx;
+    //   margin-right: 13rpx;
+    // }
+  }
+}

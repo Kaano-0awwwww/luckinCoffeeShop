@@ -1,0 +1,37 @@
+.member-purchase-container {
+    width: 48vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30rpx;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20rpx;
+    
+    .member-icon {
+        width: 80rpx;
+        height: 80rpx;
+        margin-bottom: 20rpx;
+    }
+    
+    .member-title {
+        font-family: 'Microsoft YaHei', '微软雅黑', sans-serif;
+        font-weight: bold;
+        font-size: 40rpx;
+        color: #000;
+        margin-bottom: 10rpx;
+    }
+    
+    .member-subtitle {
+        font-family: 'Microsoft YaHei', '微软雅黑', sans-serif;
+        font-weight: normal;
+        font-size: 24rpx;
+        color: #666;
+        
+        .highlight {
+            color: #2a3fb0;
+            font-weight: bold;
+        }
+    }
+}

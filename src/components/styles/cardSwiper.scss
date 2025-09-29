@@ -1,0 +1,25 @@
+.card-swiper-container {
+  // padding: 0 10rpx;
+  
+  .card-swiper {
+    // height: 320rpx; 
+    
+    .card-swiper-item {
+      display: flex;
+      // justify-content: center;
+      // align-items: center;
+      
+      .card-item {
+        // height: 300rpx;
+        box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        
+        .card-image {
+          width: 100%;
+        }
+        
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+.product-card {
+  width: 40%;
+  background: white;
+  border-radius: 12Px;
+  overflow: hidden;
+  box-shadow: 0 4Px 8Px rgba(0,0,0,0.05);
+  margin-bottom: 16Px;
+  padding: 16Px;
+
+  .image-container {
+    position: relative;
+    width: 100%;
+    height: 180Px;
+    border-radius: 8Px;
+    overflow: hidden;
+
+    .product-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .promotions {
+      position: absolute;
+      top: 10Px;
+      left: 10Px;
+      display: flex;
+      flex-direction: column;
+      gap: 4Px;
+
+      .promotion-tag {
+        padding: 2Px 6Px;
+        font-size: 10Px;
+        border-radius: 3Px;
+        color: white;
+        background-color: #ff6b6b;
+      }
+
+      .buy1get1 {
+        background-color: #e74c3c;
+      }
+      .buy2get1 {
+        background-color: #f39c12;
+      }
+    }
+  }
+
+  .product-title {
+    font-size: 14Px;
+    font-weight: bold;
+    margin-top: 12Px;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+    width: 98%;
+    overflow: hidden;
+  }
+
+  .product-subtitle {
+    font-size: 14Px;
+    color: #666;
+    margin-bottom: 8Px;
+  }
+
+  .tags-row {
+    display: flex;
+    gap: 6Px;
+    margin: 10Px 0;
+    .tag-item {
+      padding: 2Px 8Px;
+      font-size: 12Px;
+      border-radius: 50Px;
+      background-color: #e6e8f6;
+      color: #1a30a8;
+    }
+  }
+
+  .price-container {
+    display: flex;
+    flex-direction: column;
+    .original-price {
+      font-size: 14Px;
+      color: #999;
+      text-decoration: line-through;
+    }
+
+    .discounted-price {
+      font-size: 12Px;
+      // font-weight: bold;
+      color: #d95038;
+    }
+    .highlight {
+      font-size: 21Px;
+      color: #d95038;
+      font-weight: bold;
+    }
+  }
+
+  .bottom-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10Px;
+    color: #666;
+
+    .sales {
+      color: #333;
+    }
+
+    .limit {
+      color: #d32f2f;
+    }
+  }
+}

@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 92%;
+  margin-left: 4%;
+  gap: 15Px;
+
+  .titleImg {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.scrollView {
+  overflow: scroll;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.login-card-content {
+    display: flex;
+    align-items: center;
+    // padding: 20rpx 0;
+    padding-bottom: 10rpx;
+    
+    .avatar-img {
+        width:100rpx;
+        height: 100rpx;
+        border-radius: 50%;
+        margin-right: 20rpx;
+    }
+    
+    .login-text {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      line-height: 35Px;
+        
+      .greeting {
+        font-size: 28rpx;
+        color: #666666;
+        line-height: 1.5;
+      }
+      
+      .login_title {
+        font-size: 38rpx;
+        font-weight: bold;
+      }
+    }
+}
+
+.imageCardContainer {
+  display: flex;
+  width: 100%;
+  gap: 15Px
+}
+
+.functionContainer {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  .functionBox {  
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 5Px;
+    align-items: center;
+
+    .functionIcon {
+      width: 30Px;
+      height: 30Px;
+    }
+    .functionTitle {
+      font-size: 13Px;
+    }
+  }
+}

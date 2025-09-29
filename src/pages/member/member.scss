@@ -1,0 +1,131 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12Px;
+  padding: 10Px;
+  box-sizing: border-box;
+}
+
+.hot-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 12Px;
+}
+
+.category-title {
+  font-size: 18Px;
+  font-weight: bold;  
+}
+
+.category-list {
+  display: flex;
+  gap: 6Px;
+  white-space: nowrap;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 85Px;
+  padding: 5Px;
+  background-color: #fff;
+  border-radius: 8Px;
+  box-shadow: 0 2Px 6Px rgba(0,0,0,0.05);
+  text-align: center;
+  padding-bottom: 10Px;
+}
+
+.category-icon {
+  width: 48Px;
+  height: 48Px;
+  margin: 4Px auto;
+}
+
+.category-text {
+  font-size: 14Px;
+}
+
+.recommend-title {
+  font-size: 18Px;
+}
+
+.recommend-text {
+  font-size: 18Px;
+  font-weight: bold;
+  color: #333;
+}
+
+.sparkle-icon {
+  width: 16px;
+  height: 16px;
+  margin-top: -4px;
+}
+
+.underline {
+  width: 40px;
+  height: 4px;
+  background-color: #3C8DFF;
+  border-bottom-right-radius: 100%;
+  margin-top: 4px;
+  margin-left: 0;
+}
+
+.product-list {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 5Px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.tabs {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 10rpx 0;
+  align-items: center;
+  // background-color: #f8f8f8;
+  // border-bottom: 1rpx solid #ddd;
+
+
+  .tab-content {
+    display: flex;
+    gap: 15Px;
+    .tab-item {
+      font-size: 28rpx;
+      color: #666;
+      padding: 10rpx 20rpx;
+      border-radius: 10rpx;
+      transition: all 0.3s ease;
+      &.active {
+        color: #0a21a2;
+        // font-weight: bold;
+        // background-color: #e6f2ff;
+      }
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}
+.tab-img {
+  width: 20Px;
+  height: 20Px;
+}
+.order-img {
+  width: 10Px;
+  height: 10PX;
+}
+.hot-project-title {
+  padding: 8Px;
+  font-size: 15Px;
+  font-weight: bold;
+  color: #0a21a2;
+  width: 70Px;
+  text-align: center;
+  border-radius: 50Px;
+  background-color: #fff;
+}
