@@ -1,9 +1,9 @@
 export default defineAppConfig({
   pages: [
-    'pages/index/index',
-    'pages/cart/cart',
-    'pages/member/member', // 新增会员卡页面
-    'pages/ucenter/ucenter'
+    'pages/index/Index',
+    'pages/pointShop/PointShop',
+    'pages/member/Member', 
+    'pages/ucenter/Ucenter'
   ],
   window: {
     backgroundTextStyle: 'light',
@@ -17,19 +17,19 @@ export default defineAppConfig({
     custom: true,
     list: [
       {
-        pagePath: 'pages/index/index',
+        pagePath: 'pages/index/Index',
         text: ''
       },
       {
-        pagePath: 'pages/cart/cart',
+        pagePath: 'pages/pointShop/PointShop',
         text: ''
       },
       {
-        pagePath: 'pages/member/member', // 会员卡应指向独立页面
+        pagePath: 'pages/member/Member', // 会员卡应指向独立页面
         text: ''
       },
       {
-        pagePath: 'pages/ucenter/ucenter',
+        pagePath: 'pages/ucenter/Ucenter',
         text: ''
       }
     ]

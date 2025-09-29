@@ -1,0 +1,26 @@
+.vip-tag-container {
+  // width: 25%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, #f8e7b7, #fef9ee);
+  border-radius: 0 5Px 0 15Px;
+  padding: 8Px;
+  font-size: 12Px;  
+  gap: 5Px;
+  z-index: 1000;
+}
+
+.vip-icon {
+  width: 15Px;
+  height: 15Px;
+}
+
+.vip-text {
+  margin: 0;
+  font-size: 12Px;
+}
+
+.arrow-right {
+  font-size: 12Px;
+  color: #333;
+}

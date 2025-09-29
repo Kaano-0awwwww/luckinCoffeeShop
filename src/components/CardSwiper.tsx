@@ -29,7 +29,7 @@ export default function CardSwpier({
   showIndicator = true,
   autoplay = true,
   interval = 6000,
-  cardWidth = '90%',
+  cardWidth = '95%',
   borderRadius = '16rpx',
   showTag = true
 }: CardSwpierProps) {

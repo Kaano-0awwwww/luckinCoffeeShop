@@ -1,0 +1,40 @@
+.tabs {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 10rpx 0;
+  align-items: center;
+  // background-color: #f8f8f8;
+  // border-bottom: 1rpx solid #ddd;
+
+
+  .tab-content {
+    display: flex;
+    gap: 15Px;
+    .tab-item {
+      font-size: 28rpx;
+      color: #666;
+      padding: 10rpx 20rpx;
+      border-radius: 10rpx;
+      transition: all 0.3s ease;
+      &.active {
+        color: #0a21a2;
+        // font-weight: bold;
+        // background-color: #e6f2ff;
+      }
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}
+.tab-img {
+  width: 20Px;
+  height: 20Px;
+  margin-right: 5Px;
+}
+.order-img {
+  width: 10Px;
+  height: 10PX;
+}

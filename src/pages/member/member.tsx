@@ -1,5 +1,6 @@
 import { View, Text, Image } from '@tarojs/components'
 import React, { useEffect, useState } from 'react'
+import OrderTabs from '@/components/OrderTabs'
 import iconCoffee from '../../static/buy.png'
 import TabBar from '../../components/TabBar'
 import NavBar from './components/NavBar'
@@ -15,9 +16,11 @@ import iconCoffee2 from '../../static/cart.png'
 import iconCoffee3 from '../../static/Coffee_liquid.png'
 import iconCoffeeBean from '../../static/Coffee_beans.png'
 import iconClassify from '../../static/classify.png'
-// import iconSpark from '../../static'
-function VipShop() {
-  const [currentPage, setCurrentPage] = useState('pages/member/member')
+import iconSparkle from '../../static/sparkle.jpg'
+import iconUnderline from '../../static/underline.jpg'
+
+function VipShop(): React.ReactNode {
+  const [currentPage, setCurrentPage] = useState('pages/member/Member')
   
   const bannerList = [
     {
@@ -117,32 +120,15 @@ function VipShop() {
       {/* 为你推荐 标题 */}
       <View className='recommend-title'>
           <Text className='recommend-text'>为你推荐</Text>
-          <Image src='/icons/sparkle.png' className='sparkle-icon' />
-          {/* <View className='underline'></View> */}
+          <Image src={iconSparkle} className='sparkle-icon' mode='widthFix' />
+          <Image src={iconUnderline} className='underline' mode='widthFix' />
       </View>
       
       <View className='hot-project-title'>
         <Text>热销产品</Text>
       </View>
 
-      <View className='tabs'>
-        <View className='tab-content'>
-          <View className={`tab-item ${tabType === 'default' ? 'active' : ''}`} onClick={() => handleTab('default')}>默认</View>
-          <View className={`tab-item ${tabType === 'sales' ? 'active' : ''}`} onClick={() => handleTab('sales')}>
-            <Text>销量</Text>
-            <Image src={iconDefaultOrder} className='order-img' mode='widthFix' />
-          </View>
-          <View className={`tab-item ${tabType === 'price' ? 'active' : ''}`} onClick={() => handleTab('price')}>
-             <Text>价格</Text>
-            <Image src={iconDefaultOrder} className='order-img' mode='widthFix' />
-          </View>
-          <View className={`tab-item ${tabType === 'new' ? 'active' : ''}`} onClick={() => handleTab('new')}>
-             <Text>新品 </Text>
-            <Image src={iconDefaultOrder} className='order-img' mode='widthFix' />
-          </View>
-        </View>
-        <Image src={iconList} mode='widthFix' className='tab-img' />
-      </View>
+      <OrderTabs tabType={tabType} onTabChange={handleTab} />
       {/* 商品列表 */}
       <View className='product-list'> 
         {

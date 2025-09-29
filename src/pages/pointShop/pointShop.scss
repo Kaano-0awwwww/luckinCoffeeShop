@@ -1,0 +1,67 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12Px;
+  padding: 10Px;
+  box-sizing: border-box;
+}
+
+.recommend-title {
+  display: inline-block;
+  font-size: 16Px;
+  min-height: 40Px;
+  position: relative;
+  align-items: center;
+  min-width: 86Px;
+
+  .recommend-text {
+    font-size: 16Px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .sparkle-icon {
+    width: 16Px;
+    height: 16Px;
+    position: absolute;
+    top: 2Px;
+    right: 0;
+  }
+  .underline {
+    width: 55Px;
+    position: absolute;
+    left: 10Px;
+    bottom: 0;
+  }
+}
+
+.product-list {
+  display: flex;
+  width: 100%;
+  justify-content: space-around ;
+  gap: 10Px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+.projectTitleList {
+  overflow: scroll;
+  width: 100%;
+  white-space: nowrap;
+  display: flex;
+  gap: 10Px;
+
+  .hot-project-title {
+    display: inline-block;
+    padding: 8Px;
+    font-size: 15Px;
+    min-width: 50Px;
+    text-align: center;
+    border-radius: 50Px;
+    background-color: #fff;
+    margin-right: 10PX;
+    &.active {
+      font-weight: bold;
+      color: #0a21a2;
+    }
+  }
+}

@@ -18,9 +18,10 @@ import iconSignIn from '../../static/signIn.png'
 import iconLottery from '../../static/lottery.png'
 import iconRecord from '../../static/record.png'
 import iconTask from '../../static/task.png'
+import VipTag from '../../components/VipTag'
 
 export default function Index() {
-  const [currentPage, setCurrentPage] = useState('pages/index/index');
+  const [currentPage, setCurrentPage] = useState('pages/index/Index');
   useLoad(() => {
     console.log('Page loaded.')
   })
@@ -32,27 +33,28 @@ export default function Index() {
       url: bannerUrl2
     }
   ]
-  const productList = [{
-    imageUrl: product1,
-    title: '小桑葚果蔬茶（超...）',
-    price: 9.9,
-    originalPrice: 32,
-    isPopular: true
-  },
-  {
-    imageUrl: product1,
-    title: '小桑葚果蔬茶（超...）',
-    price: 9.9,
-    originalPrice: 32,
-    isPopular: true
-  },
-  {
-    imageUrl: product1,
-    title: '小桑葚果蔬茶（超...）',
-    price: 9.9,
-    originalPrice: 32,
-    isPopular: true
-  }
+  const productList = [
+    {
+      imageUrl: product1,
+      title: '小桑葚果蔬茶（超...）',
+      price: 9.9,
+      originalPrice: 32,
+      isPopular: true
+    },
+    {
+      imageUrl: product1,
+      title: '小桑葚果蔬茶（超...）',
+      price: 9.9,
+      originalPrice: 32,
+      isPopular: true
+    },
+    {
+      imageUrl: product1,
+      title: '小桑葚果蔬茶（超...）',
+      price: 9.9,
+      originalPrice: 32,
+      isPopular: true
+    }
   ]
 
   const imageCardList = [
@@ -106,19 +108,24 @@ export default function Index() {
       <View className='container'>
 
         {/* 登陆卡片 */}
-        <Card title='' subTitle=''>
-          <View className='login-card-content'>
-            <Image 
-              src='https://fbbc.cdn.bcebos.com/20250925/128a167f74994f18a391528623389c41.jpeg' 
-              className='avatar-img'
-              mode='aspectFill'
-            />
-            <View className='login-text'>
-              <Text className='login_title'>{'登录/注册 >'}</Text>
-              <Text className='greeting'>Hi，加入会员享受更多会员权益哟~~</Text>
+        <View className='loginContianer'>
+          {/* <View className='white'></View> */}
+          <Card title='' subTitle=''>
+              <View className='login-card-content'>
+              <Image 
+                src='https://fbbc.cdn.bcebos.com/20250925/128a167f74994f18a391528623389c41.jpeg' 
+                className='avatar-img'
+                mode='aspectFill'
+              />
+              <View className='login-text'>
+                <Text className='login_title'>{'登录/注册 >'}</Text>
+                <Text className='greeting'>Hi，加入会员享受更多会员权益哟~</Text>
+              </View>
             </View>
-          </View>
-        </Card>
+            <VipTag className='vipContainer' />
+          </Card>
+        </View>
+
 
         {/* 功能区域 */}
         <View className='imageCardContainer'>

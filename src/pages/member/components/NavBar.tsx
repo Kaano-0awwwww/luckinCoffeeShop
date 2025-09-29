@@ -13,12 +13,13 @@ function NavBar() {
   }, [])
 
   return (
-    <View className='navbar' style={{paddingTop: safeTop}}>
+    <View className='navbar' style={{ paddingTop: safeTop }}>
       {/* 左侧标题 */}
       <Text className='navbar-title'>会员商城</Text>
 
       {/* 中间搜索框 */}
       <View className='navbar-search'>
+        <Image src={iconSearch} className='search-icon' mode='widthFix' />
         <Input
           placeholder='搜索商品'
           className='search-input'

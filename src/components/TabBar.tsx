@@ -1,6 +1,6 @@
 import { View, Image, Text } from "@tarojs/components"
 import { hideTabBar, switchTab } from "@tarojs/taro"
-import { useEffect } from "react"
+import { useCallback, useEffect } from "react"
 import './styles/tabBar.scss'
 import iconHome from '../static/home.png'
 import iconHomeSelect from '../static/home@selected.png'
@@ -10,6 +10,7 @@ import iconMy from '../static/my.png'
 import iconMySelect from '../static/my@selected.png'
 import vipShop from '../static/vipShop.png'
 import vipShopSelect from '../static/vipShop@selected.png'
+import iconLuckin from '../static/luckin.png'
 
 interface Props {
     currentPage: string; // 当前页面
@@ -33,25 +34,25 @@ export default ({ currentPage, color = '#B7B7B7', checkedColor = '#3C8DFF', back
     
     const tabbarList: TabBarItem[] = [
         {
-            pagePath: 'pages/index/index',
+            pagePath: 'pages/index/Index',
             iconPath: iconHome,
-            selectedIconPath: iconHomeSelect,
+            selectedIconPath: iconLuckin,
             text: '首页'
         },
         {
-            pagePath: 'pages/member/member',
+            pagePath: 'pages/member/Member',
             iconPath: vipShop,
             selectedIconPath: vipShopSelect,
             text: '会员商城'
         },
         {
-            pagePath: 'pages/cart/cart',
+            pagePath: 'pages/pointShop/PointShop',
             iconPath: shop,
             selectedIconPath: shopSelect,
             text: '积分商城'
         },
         {
-            pagePath: 'pages/ucenter/ucenter',
+            pagePath: 'pages/ucenter/Ucenter',
             iconPath: iconMy,
             selectedIconPath: iconMySelect,
             text: '我的'
@@ -60,7 +61,7 @@ export default ({ currentPage, color = '#B7B7B7', checkedColor = '#3C8DFF', back
 
     // useEffect(() => {
     //   hideTabBar(); // 隐藏tabBar栏
-    // }, []);
+  // }, []);
 
   function onNav(url: string) {
     console.log(url);

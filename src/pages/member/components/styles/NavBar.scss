@@ -10,13 +10,14 @@
   border-bottom: 1px solid #e8e8e8;
   gap: 15Px;
   z-index: 1000;
+  box-sizing: border-box;
 
   .navbar-title {
     // position: absolute;
     // left: 10Px;  
     margin-top: 3Px;
     min-width: 20vw;
-    font-size: 21Px;
+    font-size: 20Px;
     font-weight: bold;
     // color: #333;
   }
@@ -26,16 +27,25 @@
     margin-top: 3Px;
     position: relative;
     width: 40vw;
-  }
-  .search-input {
-    width: 100%;
-    padding: 8px 12px;
-    border-radius: 45Px;
+    display: flex;
+    align-items: center;
     border: 1px solid #ddd;
     background-color: white;
-    font-size: 14Px;
-  }
-  .search-placeholder {
-    font-size: 14Px;
+    border-radius: 45Px;
+
+    .search-icon {
+      width: 22.5Px;
+      height: 22.5Px;
+      margin: 0 5Px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 4Px 0;
+      font-size: 12Px;
+    }
+
   }
 }
+  .search-placeholder {
+      font-size: 12Px;
+  }
