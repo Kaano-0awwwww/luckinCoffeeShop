@@ -69,6 +69,8 @@ export default ({ currentPage, color = '#B7B7B7', checkedColor = '#3C8DFF', back
     switchTab({ url: `/${url}` })
     }
 
+  const isHomePage = currentPage === 'pages/index/Index';
+  
     return (
         <View style={{ height }}>
             <View className='tabbar_main' style={{ zIndex, backgroundColor, height }}>
@@ -78,8 +80,12 @@ export default ({ currentPage, color = '#B7B7B7', checkedColor = '#3C8DFF', back
                             {
                                 currentPage === item.pagePath ?
                                     <>
-                                        <Image src={item.selectedIconPath} />
-                                        <Text style={{ color: selectColor }}>{item.text}</Text>
+                              <Image src={item.selectedIconPath} style={{
+                                width: isHomePage ? '50Px' : '20Px',
+                                height: isHomePage ? '50Px' : '20Px'
+                              }}
+                              />
+                                        {!isHomePage && (<Text style={{ color: selectColor }}>{item.text}</Text>)}
                                     </> :
                                     <>
                                         <Image src={item.iconPath} />

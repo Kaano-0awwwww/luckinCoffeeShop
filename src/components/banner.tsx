@@ -4,9 +4,10 @@ import './styles/banner.scss'
 
 const Banner: React.FC<any> = ({
   bannerList,
+  className = ''
 }) => {
   return (
-    <View className='swiperContainer'>
+    <View className={`swiperContainer ${className}`}>
       <Swiper
         className='swiper' 
         indicatorColor='#fff'

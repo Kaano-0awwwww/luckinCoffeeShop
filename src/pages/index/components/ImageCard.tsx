@@ -10,12 +10,17 @@ interface ImageCardProps {
 export default function MemberPurchase(props: ImageCardProps) {
     return (
         <View className='member-purchase-container'>
-            <Image 
-              src={props.url}
-              className='member-icon'
-              mode='aspectFill'
-            />
-        <Text className='member-title'>{props.title}</Text>
+          <Image 
+            src={props.url}
+            className='member-icon'
+            mode='widthFix'
+          />
+        {/* <Text className='member-title'>{props.title}</Text> */}
+          <Image 
+            src={props.title}
+            mode='widthFix'
+            className='member-title'
+          />
         <Text className='member-subtitle'>{props.subTitle}<Text className='highlight'>
           {props.highlightTitle}</Text></Text>
         </View>

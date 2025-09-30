@@ -3,24 +3,25 @@
   display: flex;
   align-items: center;
   background: linear-gradient(to right, #f8e7b7, #fef9ee);
-  border-radius: 0 5Px 0 15Px;
-  padding: 8Px;
-  font-size: 12Px;  
-  gap: 5Px;
-  z-index: 1000;
+  border-radius: 0 10Px 0 0Px;
+  // padding: 10Px 10Px;
+  width: 120Px;
+  height: 40Px;
+  .line{
+    display: flex;
+    align-items: center;
+    gap: 2.5Px;
+    margin-bottom: 9Px;
+    margin-left: 15Px;
+  }
 }
 
 .vip-icon {
-  width: 15Px;
-  height: 15Px;
+  width: 13Px;
+  height: 13Px;
 }
 
 .vip-text {
   margin: 0;
-  font-size: 12Px;
-}
-
-.arrow-right {
-  font-size: 12Px;
-  color: #333;
+  font-size: 11Px;
 }

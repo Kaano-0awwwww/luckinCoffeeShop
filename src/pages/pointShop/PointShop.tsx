@@ -98,7 +98,7 @@ function PointShop(): React.ReactNode {
 
   const [activeTitle, setActiceTitle] = useState('积分热销');
   const projectTitleList = ['积分热销', '积分兑咖啡', '积分兑换试饮', '健康季大使']
-  const recommendTItleList = ['积分+钱购', '全积分兑换']
+  const recommendTItleList = ['积分+钱购']
   function handleTitle(title: string) {
     setActiceTitle(title)
   }

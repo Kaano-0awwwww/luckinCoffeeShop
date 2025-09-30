@@ -7,14 +7,15 @@ export default function VipTag({
   className = ''
 }): React.ReactNode {
   return (<>
-     <View className={`vip-tag-container ${className}`}>
-      <Image
-        src={iconVip}
-        className='vip-icon'
-        mode='widthFix'
-      />
-      <View className='vip-text'>会员权益</View>
-      <View className='arrow-right'>{'>'}</View>
+    <View className={`vip-tag-container ${className}`}>
+      <View className='line'>
+        <Image
+          src={iconVip}
+          className='vip-icon'
+          mode='widthFix'
+        />
+        <View className='vip-text'>{'会员权益 >'}</View>
+      </View>
     </View>
   </>)
 }
