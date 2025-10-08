@@ -54,7 +54,7 @@
     .login-text {
       display: flex;
       flex-direction: column;
-      flex: 1;
+      // flex: 1;
       line-height: 35Px;
         
       .greeting {
@@ -124,16 +124,16 @@
 }
 
 .loginCard {
-  width: 100%;
+  // width: 100%;
   padding: 20Px;
   background-image: url(../../static/luckin_icon/index/15-32-42.png);
   background-repeat: no-repeat;
-  background-size: cover; 
+  background-size: contain; 
   position: relative;
   z-index: 1000;
   transform: translateY(-100Px);
   margin-bottom: -100Px;
-  &:before {
+  &::after {
     content: '';
     position: absolute;
     top: 0;
@@ -141,7 +141,8 @@
     right: 0;
     bottom: 0;
     background-image: url(../../static/luckin_icon/index/15-32-42.png);
-    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: contain;
     z-index: 1; // 确保背景在 VipTag 之上
   }
 }

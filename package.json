@@ -59,6 +59,7 @@
     "@tarojs/runtime": "4.1.7",
     "@tarojs/shared": "4.1.7",
     "@tarojs/taro": "4.1.7",
+    "pnpm": "^10.18.1",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },

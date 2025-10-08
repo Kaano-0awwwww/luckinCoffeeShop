@@ -2,17 +2,17 @@
   // width: 25%;
   display: flex;
   align-items: center;
+  justify-content: center;
   background: linear-gradient(to right, #f8e7b7, #fef9ee);
   border-radius: 0 10Px 0 0Px;
   // padding: 10Px 10Px;
   width: 120Px;
-  height: 40Px;
+  height: 30Px;
   .line{
     display: flex;
     align-items: center;
-    gap: 2.5Px;
-    margin-bottom: 9Px;
-    margin-left: 15Px;
+    gap: 5Px;
+    // margin-bottom: 9Px;
   }
 }
 
