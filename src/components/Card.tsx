@@ -4,8 +4,8 @@ import './styles/card.scss' // 修改导入路径
 import IconTextRL from './IconTextRL'
 
 interface CardV3Props {
-  title: string
-  subTitle: string
+  title?: string
+  subTitle?: string
   children: React.ReactNode
   className?: string
   active?: boolean
@@ -13,16 +13,18 @@ interface CardV3Props {
   hasMore?: boolean
   onClickMore?: () => void
   backgroundColor?: string
+  moreText?: string
 }
 
 const Card: React.FC<CardV3Props> = ({
-  title,
-  subTitle,
+  title= '',
+  subTitle= '',
   children,
   className,
   active,
   theme,
   hasMore = false,
+  moreText = '更多 >',
   onClickMore = () => { }
 }) => {
   return (
@@ -53,8 +55,7 @@ const Card: React.FC<CardV3Props> = ({
             }}
           >
             <IconTextRL
-              color='#fff'
-              text='更多直播'
+              text={moreText}
               icon='chevron-right'
               customIconClassName='moreIcon'
             />

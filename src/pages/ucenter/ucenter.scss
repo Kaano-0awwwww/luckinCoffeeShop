@@ -1,0 +1,134 @@
+.avatarContainer {
+  width: 100%;
+  height: 260Px;
+  display: flex;
+  padding: 10Px;
+  background-image: url('../../static/luckin_icon/my/15-38-10.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  align-items: center;
+  .loginLine {
+    display: flex;
+    align-items: center;
+    gap: 15Px;
+    font-size: 18Px;
+    font-weight: bold;
+    padding: 15Px;
+    .avatarImg {
+      width: 60Px;
+      height: 60Px;
+      border-radius: 50%;
+    }
+  }
+}
+.container {
+  // width: 100%;
+  padding: 10PX;
+  display: flex;
+  flex-direction: column;
+  gap: 15Px;
+}
+.vipContainer {
+  transform: translateY(-90Px);
+  margin-bottom: -90PX;
+}
+.vipTag {
+  // width: 25%;
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    padding: 10Px;
+    align-items: center;
+    background: linear-gradient(to right, #f8e7b7, #fef9ee);
+    border-radius: 10Px 10Px 0 0;
+    border: 1px solid #fff;
+    font-size: 12Px;
+    justify-content: space-between;
+  // .line{
+  //   display: flex;
+  //   align-items: center;
+  //   gap: 5Px;
+  //   // margin-bottom: 9Px;
+  // }
+}
+/* 白色圆角统计卡 */
+.statsBox {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-around; 
+  /* 每项 */
+  .statItem {
+    text-align: center;
+    padding: 0 6Px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* 数字样式 */
+  .statNum {
+    font-size: 14Px;
+    font-weight: bold;
+  }
+
+  /* 描述文字 */
+  .statLabel {
+    font-size: 12Px;
+    color: #8b8b8b;
+  }
+}
+
+.order-list {
+  display: flex;
+  gap: 6Px;
+  white-space: nowrap;
+  justify-content: space-around;
+
+  .order-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5Px;
+    align-items: center;
+    width: 18vw;
+    padding: 5Px;
+    text-align: center;
+  }
+
+  .order-icon {
+    width: 30Px;
+    height: 30Px;
+    margin: 4Px auto;
+  }
+
+  .order-text {
+    font-size: 12Px;
+  }
+}
+
+.tool-list {
+  display: flex;
+  gap: 6Px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+
+  .tool-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5Px;
+    align-items: center;
+    width: 15vw;
+    text-align: center;
+  }
+
+  .tool-icon {
+    width: 35Px;
+    height: 35Px;
+    margin: 4Px auto;
+  }
+
+  .tool-text {
+    font-size: 12Px;
+  }
+}
