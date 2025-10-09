@@ -5,7 +5,9 @@
   padding: 10Px;
   box-sizing: border-box;
 }
-
+.bannerContainer {
+  height: 75vw;
+}
 .recommend-title {
   display: inline-block;
   font-size: 16Px;
@@ -24,14 +26,14 @@
     width: 16Px;
     height: 16Px;
     position: absolute;
-    top: 2Px;
+    top: 0;
     right: 0;
   }
   .underline {
-    width: 55Px;
+    width: 35Px;
     position: absolute;
-    left: 10Px;
-    bottom: 0;
+    left: 17Px;
+    bottom: 5PX;
   }
 }
 
@@ -53,7 +55,7 @@
   .hot-project-title {
     display: inline-block;
     padding: 8Px;
-    font-size: 15Px;
+    font-size: 14Px;
     min-width: 50Px;
     text-align: center;
     border-radius: 50Px;
@@ -62,6 +64,121 @@
     &.active {
       font-weight: bold;
       color: #0a21a2;
+    }
+  }
+}
+.loginCard {
+  // width: 100%;
+  // padding: 10Px 10Px 120Px 10PX;
+  height: 150Px;
+  background-image: url(../../static/luckin_icon/point/15-36-03.png);
+  background-repeat: no-repeat;
+  background-size: contain; 
+  position: relative;
+  z-index: 1000;
+  // transform: translateY(-100Px);
+  // margin-bottom: -100Px;
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(../../static/luckin_icon/point/15-36-03.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: 1; // 确保背景在 VipTag 之上
+  }
+}
+.login-card-content {
+    position: relative;
+    z-index: 2;
+    padding: 10Px;
+    // padding: 20rpx 0;
+    // padding-bottom: 10rpx;
+
+    .pointTitle {
+      font-size: 15Px;
+      display: flex;
+      align-items: center;
+      margin-left: 95Px;
+      margin-bottom: 15Px;
+      .point-img {
+        width: 15Px;
+        height: 15Px;
+      }
+    }
+    
+    .login-text {
+      display: flex;
+      flex-direction: column;
+      // flex: 1;
+      line-height: 35Px;
+        
+      .greeting {
+        font-size: 12Px;
+        color: #666666;
+        line-height: 1.5;
+      }
+      
+      .login_title {
+        font-size: 38rpx;
+        font-weight: bold;
+      }
+    }
+}
+.vipContainer { 
+  position: absolute;
+  top: 5Px;
+  right: 0;
+  z-index: 0
+}
+.pointCardContainer {
+  display: flex;
+  gap: 10Px;
+  .cardItem {
+    background-image: url(../../static/luckin_icon/point/15-36-27.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    width: 100Px;
+    height: 70PX;
+    border-radius: 10Px;
+    font-size: 20Px;
+    font-weight: bold;
+    padding: 10Px;
+    
+    .iconBox {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .iconArrow {
+      width: 35Px;
+      height: 35Px;
+      margin-top: 15Px;
+    }
+    .iconPoint {
+      width: 45Px;
+      height: 45Px;
+    }
+  }
+  .pointContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    font-size: 12Px;
+    .line {
+      display: flex;
+      align-items: center;
+      gap: 5Px;
+      .iconPointDetail {
+        width: 20Px;
+        height: 20Px;
+      }
     }
   }
 }

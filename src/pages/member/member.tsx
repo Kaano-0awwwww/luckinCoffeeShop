@@ -1,33 +1,30 @@
 import { View, Text, Image } from '@tarojs/components'
 import React, { useEffect, useState } from 'react'
 import OrderTabs from '@/components/OrderTabs'
-import iconCoffee from '../../static/buy.png'
+import iconCoffee from '@/static/luckin_icon/vip/22-43-09.png'
+import iconCoffee2 from '@/static/luckin_icon/vip/22-43-12.png'
+import iconCoffee3 from '@/static/luckin_icon/vip/22-43-14.png'
+import iconCoffeeBean from '@/static/luckin_icon/vip/22-43-18.png'
+import iconClassify from '@/static/luckin_icon/vip/22-42-50.png'
+import iconSparkle from '@/static/luckin_icon/vip/22-43-04.png'
+import iconUnderline from '@/static/luckin_icon/vip/22-43-01.png'
 import TabBar from '../../components/TabBar'
 import NavBar from './components/NavBar'
 import Banner from '../../components/banner'
-import bannerUrl1 from '../../static/banner1.jpg'
-import bannerUrl2 from '../../static/banner2.jpg'
 import './member.scss'
 import ProductCard from '../index/components/ProductCard'
-import iconList from '../../static/list.png'
-import iconDefaultOrder from '../../static/default_order.png'
 import imgProduct from '../../static/product2.jpg'
-import iconCoffee2 from '../../static/cart.png'
-import iconCoffee3 from '../../static/Coffee_liquid.png'
-import iconCoffeeBean from '../../static/Coffee_beans.png'
-import iconClassify from '../../static/classify.png'
-import iconSparkle from '../../static/sparkle.jpg'
-import iconUnderline from '../../static/underline.jpg'
+
 
 function VipShop(): React.ReactNode {
   const [currentPage, setCurrentPage] = useState('pages/member/Member')
   
   const bannerList = [
     {
-      url: bannerUrl1
+      url: 'https://fbbc.cdn.bcebos.com/20251009/ffef7d9f65874f2383d3fa3422cb33bf.jpg'
     },
     {
-      url: bannerUrl2
+      url: 'https://fbbc.cdn.bcebos.com/20251009/5e7ef3a20a6045348f5ed1bb2a660bab.jpg'
     }
   ]
   const categories = [
@@ -103,7 +100,7 @@ function VipShop(): React.ReactNode {
     <NavBar />
 
     <View className='container'>
-      <Banner bannerList={bannerList} />
+      <Banner bannerList={bannerList} className='bannerContainer' />
 
       <View className='hot-categories'>
         <Text className='category-title'>热门分类</Text>

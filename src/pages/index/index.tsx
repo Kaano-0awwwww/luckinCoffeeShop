@@ -171,7 +171,6 @@ export default function Index() {
             <VipTag className='vipContainer' />
         </View>
 
-
         {/* 功能区域 */}
         <View className='imageCardContainer'>
           {imageCardList.map((item, index) => <ImageCard key={index} {...item} />)}

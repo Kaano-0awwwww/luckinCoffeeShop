@@ -1,39 +1,31 @@
 import { View, Text, Image, ScrollView } from '@tarojs/components'
 import React, { useEffect, useState } from 'react'
 import OrderTabs from '@/components/OrderTabs'
-import iconCoffee from '../../static/buy.png'
+import iconArrow from '@/static/luckin_icon/point/15-36-46.png'
+import iconSparkle from '@/static/luckin_icon/vip/22-43-04.png'
+import iconUnderline from '@/static/luckin_icon/vip/22-43-01.png'
+import VipTag from '@/components/VipTag'
+import iconPoint from '@/static/luckin_icon/point/15-36-19.png'
+import iconPoint2 from '@/static/luckin_icon/point/15-36-51.png'
+import iconPointDetail from '@/static/luckin_icon/point/15-36-57.png'
+import iconPointRule from '@/static/luckin_icon/point/15-35-56.png'
 import TabBar from '../../components/TabBar'
 import Banner from '../../components/banner'
-import bannerUrl1 from '../../static/banner1.jpg'
-import bannerUrl2 from '../../static/banner2.jpg'
 import './pointShop.scss'
 import ProductCard from '../index/components/ProductCard'
 import imgProduct from '../../static/product2.jpg'
-import iconCoffee2 from '../../static/cart.png'
-import iconCoffee3 from '../../static/Coffee_liquid.png'
-import iconCoffeeBean from '../../static/Coffee_beans.png'
-import iconClassify from '../../static/classify.png'
-import iconSparkle from '../../static/sparkle.jpg'
-import iconUnderline from '../../static/underline.jpg'
 
 function PointShop(): React.ReactNode {
   const [currentPage, setCurrentPage] = useState('pages/pointShop/PointShop')
   
   const bannerList = [
     {
-      url: bannerUrl1
+      url: 'https://fbbc.cdn.bcebos.com/20251009/ffef7d9f65874f2383d3fa3422cb33bf.jpg'
     },
     {
-      url: bannerUrl2
+      url: 'https://fbbc.cdn.bcebos.com/20251009/5e7ef3a20a6045348f5ed1bb2a660bab.jpg'
     }
   ]
-  const categories = [
-    { name: '冻干咖啡', url: iconCoffee},
-    { name: '挂耳咖啡', url: iconCoffee2 },
-    { name: '咖啡液', url: iconCoffee3 },
-    { name: '咖啡豆', url: iconCoffeeBean },
-    { name: '全部分类', url: iconClassify }
-  ];
     const productList = [
     {
       image: imgProduct,
@@ -97,15 +89,72 @@ function PointShop(): React.ReactNode {
   }
 
   const [activeTitle, setActiceTitle] = useState('积分热销');
-  const projectTitleList = ['积分热销', '积分兑咖啡', '积分兑换试饮', '健康季大使']
+  const projectTitleList = ['全部商品', ' V1专享', 'V2专享', 'V3专享', 'V4专享',  '健康季大使']
   const recommendTItleList = ['积分+钱购']
   function handleTitle(title: string) {
     setActiceTitle(title)
   }
   return (<>
-    <Banner bannerList={bannerList} />
-    <View className='container'> 
-      
+    <Banner bannerList={bannerList} className='bannerContainer' />
+      <View className='container'> 
+        <View className='loginCard'>
+          <View className='login-card-content'>
+            <View className='pointTitle'>
+              <Text>我的积分</Text>
+              <Image 
+                src={iconPoint}
+                className='point-img'
+                mode='aspectFill'
+              />
+          </View>
+          
+          <View className='pointCardContainer'>
+            <View className='cardItem'>
+              <Text>可用积分</Text>
+              <Text style={{ 'color': '#0122a9', 'fontSize': '16Px'}}>0</Text>
+            </View>
+
+            <View className='cardItem'>
+              <Text>赚积分</Text>
+              <View className='iconBox'>
+                <Image 
+                  src={iconArrow}
+                  className='iconArrow'
+                  mode='widthFix'
+                />
+                <Image 
+                  src={iconPoint2}
+                  className='iconPoint'
+                  mode='widthFix'
+                />
+              </View>
+            </View>
+
+            <View className='pointContent'>
+              <View className='line'>
+                <Image 
+                  src={iconPointDetail}
+                  className='iconPointDetail'
+                  mode='widthFix'
+                />
+                <Text>积分明细</Text>
+              </View>
+
+              <View className='line'>
+                <Image 
+                  src={iconPointRule}
+                  className='iconPointDetail'
+                  mode='widthFix'
+                />
+                <Text>积分规则</Text>
+              </View>
+            </View>
+
+          </View>
+
+        </View>
+        <VipTag className='vipContainer' />
+      </View>
       {/* 为你推荐 标题 */}
       <ScrollView scrollX className='projectTitleList'>
         {

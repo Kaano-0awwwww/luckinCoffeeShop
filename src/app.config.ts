@@ -5,6 +5,15 @@ export default defineAppConfig({
     'pages/member/Member', 
     'pages/ucenter/Ucenter'
   ],
+  // subPackages: [        // 分包配置
+  //     {
+  //       root: "pages",  // 分包根目录
+  //       pages: [          // 分包内页面路径（相对root）
+
+  //       ],
+  //       independent: true // 可选：声明为独立分包
+  //     },
+  //   ],
   window: {
     backgroundTextStyle: 'light',
     // navigationBarBackgroundColor: '#fff',
